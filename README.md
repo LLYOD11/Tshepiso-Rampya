@@ -9,7 +9,7 @@ Early-career IT & Cloud professional with a focus on practical systems, enterpri
   Practical exposure to incident management, escalation logic, and cloud contact centre environments.
 
 ## Technical Focus
-- Cloud platforms (AWS, Oracle Cloud)
+- Cloud platforms (AWS, Oracle Cloud & Azure)
 - Enterprise systems (ServiceNow, contact centre platforms)
 - Networking fundamentals
 - Web and API fundamentals
